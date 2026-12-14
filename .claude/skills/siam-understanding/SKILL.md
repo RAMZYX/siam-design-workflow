@@ -44,7 +44,7 @@ If the user says "I don't know", record it as an open question — don't fill th
 ## Step 3 — Write the document
 - Copy the template to `understanding-docs/[product-or-feature]-understanding.md` (kebab-case name), unless the user names another location.
 - Fill every section. Write `N/A` with a reason where a section doesn't apply (for example, no domain framework).
-- Keep three kinds of content separate, as the reference example does:
+- Keep three kinds of content separate, as the Compliance Plus example does:
   - **From the source** — "The recording highlights…", "The client mentioned…".
   - **My understanding** — clearly labelled interpretation.
   - **Proposed** — features, journey and UX direction; state that screens are not confirmed.
