@@ -1,6 +1,6 @@
 ---
 name: siam-understanding
-description: Create a Siam product or feature understanding document — what the product or feature is, the problem, users, proposed features, journey, initial UX direction, considerations and open questions — from a meeting recording transcript or by asking the user guided questions, using the team's understanding template and the Compliance Plus reference example. Use when the user asks for an understanding doc, a product or feature understanding, a kickoff summary, "what did we understand from the call", or runs /siam-understanding.
+description: Create a Siam product or feature understanding document — what the product or feature is, the problem, users, proposed features, journey, initial UX direction, considerations and open questions — from a meeting recording transcript or by asking the user guided questions, using the team's understanding template and the Compliance Plus example in understanding-docs. Use when the user asks for an understanding doc, a product or feature understanding, a kickoff summary, "what did we understand from the call", or runs /siam-understanding.
 ---
 
 # Siam understanding document
@@ -9,7 +9,7 @@ Produce a first "understanding" document for a product or a single feature, in t
 
 ## Read first
 - `understanding-docs/understanding-template.md` — the structure to fill. Follow its sections and order.
-- `reference-examples/compliance-plus-understanding.md` — a finished example. Match its tone, depth and plain language. Never copy its content into another project.
+- `understanding-docs/example-compliance-plus-understanding.md` — a finished example. Match its tone, depth and plain language. Never copy its content into another project.
 
 ## Step 1 — Ask how to start
 Ask this first, and wait for the answer:

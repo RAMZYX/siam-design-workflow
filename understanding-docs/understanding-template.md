@@ -3,7 +3,7 @@
 > **How to use this template**
 > Duplicate this file as `[product-or-feature]-understanding.md`. Fill it from a kickoff recording or transcript, a brief, or answers to questions. Write it for the team and the client to read: plain language, short paragraphs and bullets.
 >
-> Keep three kinds of content apart, as the [Compliance Plus example](../reference-examples/compliance-plus-understanding.md) does:
+> Keep three kinds of content apart, as the [Compliance Plus example](example-compliance-plus-understanding.md) does:
 > - **From the source**: what the recording, transcript or brief actually said ("The recording highlights…").
 > - **My understanding**: your interpretation, labelled as such.
 > - **Proposed**: features, journeys and screens you suggest. They are not confirmed until the client or product owner agrees.

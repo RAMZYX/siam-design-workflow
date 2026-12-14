@@ -1,6 +1,6 @@
 # COMPLIANCE PLUS | PRODUCT UNDERSTANDING
 
-> **Reference example** for the [understanding template](../understanding-docs/understanding-template.md). Source: the "Compliance Plus – Product Understanding Document" Google Doc, converted to Markdown. Only change: the open questions are numbered 1–8 (the original was numbered 9–16).
+> **Example** for the [understanding template](understanding-template.md). Source: the "Compliance Plus – Product Understanding Document" Google Doc, converted to Markdown. Only change: the open questions are numbered 1–8 (the original was numbered 9–16).
 
 ## Compliance Plus
 **Product Understanding Document**
